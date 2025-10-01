@@ -1,0 +1,44 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "school-connect-app",
+          "appId": "1:775245386048:android:45412a6a1554922b3d2aa5",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "school-connect-app",
+          "appId": "1:775245386048:ios:6d5fc83b6b94dbb43d2aa5",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "school-connect-app",
+          "configurations": {
+            "android": "1:775245386048:android:45412a6a1554922b3d2aa5",
+            "ios": "1:775245386048:ios:6d5fc83b6b94dbb43d2aa5",
+            "web": "1:775245386048:web:ea96136f5de0d0543d2aa5"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "venv",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

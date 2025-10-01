@@ -1,0 +1,31 @@
+name: school_connect_app
+description: "School connect app"
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.1 <4.0.0"
+
+dependencies:
+  cloud_firestore: ^5.0.2
+  dart_firebase_admin: ^0.4.0
+  firebase_auth: ^5.1.1
+  firebase_core: ^3.1.1
+  firebase_storage: ^12.1.1
+  flutter:
+    sdk: flutter
+  flutterfire_cli: null
+  image_picker: ^1.1.2
+  table_calendar: ^3.1.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
